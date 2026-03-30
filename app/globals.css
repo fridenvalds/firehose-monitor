@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700;800&family=Barlow:wght@300;400;500&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --bg: #06080D;
+  --bg-surface: #0D1117;
+  --bg-elevated: #161B22;
+  --border: #1E2730;
+  --border-bright: #2D3748;
+  --text-primary: #E8E3D5;
+  --text-secondary: #8892A0;
+  --text-muted: #4A5568;
+  --accent-fire: #FF4500;
+  --accent-fire-dim: rgba(255, 69, 0, 0.12);
+  --accent-dc: #3B82F6;
+  --accent-dc-dim: rgba(59, 130, 246, 0.1);
+  --accent-rc: #10B981;
+  --accent-rc-dim: rgba(16, 185, 129, 0.1);
+  --font-display: 'Barlow Condensed', sans-serif;
+  --font-body: 'Barlow', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--accent-fire); color: #fff; }
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border-bright); border-radius: 3px; }
+
+a { color: inherit; text-decoration: none; }
